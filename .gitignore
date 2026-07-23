@@ -1,0 +1,8 @@
+# Obsidian's per-vault settings — created when someone opens the folder as a vault.
+# Not part of the kit; keep it out of the repo.
+.obsidian/
+
+# macOS / editor cruft
+.DS_Store
+*.swp
+.vscode/
