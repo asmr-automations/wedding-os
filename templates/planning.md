@@ -18,11 +18,15 @@ status: template
 
 ## Event schedule
 
-<!-- The actual timeline of events, once reserved. -->
+<!-- The actual timeline of events, once reserved. Many weddings are MORE THAN ONE EVENT — a welcome party,
+     a rehearsal dinner, cultural/religious ceremonies (e.g. mehndi, sangeet, tea ceremony, nikah), the main
+     ceremony, the reception, a next-day brunch. List every event with its own space and time; each may have
+     its own vendors and its own requirements. For cultural/religious events, note anything special the
+     ceremony needs (ritual items, specific sound/mic setup, seating, timing, an officiant's requirements). -->
 
-| Event | Venue / space | When |
-|---|---|---|
-| | | |
+| Event | Venue / space | When | Notes / special requirements |
+|---|---|---|---|
+| | | | |
 
 ## Key dates & deadlines
 

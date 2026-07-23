@@ -15,16 +15,27 @@ status: template
 - **Confirmed (RSVP yes):**
 - **Final count deadline:** <!-- from the venue/caterer contract — the date the number locks -->
 
-## Guests
+## Guests & RSVP tracking
 
-<!-- Keep it simple: name, side/group, RSVP status, and any note (dietary, plus-one, room booked).
-     A table works; so does a grouped list. -->
+<!-- Name, side/group, RSVP status, meal choice, and any note (dietary, plus-one, kids). Keep RSVP current —
+     it's what the final headcount and seating are built from. The agent can tally yes/no/pending on request
+     and tell you who still hasn't replied so you can chase them. -->
 
-| Name | Side / group | RSVP | Notes |
-|---|---|---|---|
-| | | | |
+| Name | Side / group | RSVP (yes/no/pending) | Meal | Notes |
+|---|---|---|---|---|
+| | | | | |
+
+## Seating plan
+
+<!-- Build this once RSVPs firm up. One block per table with who's on it. The agent can help balance tables,
+     keep feuding relatives apart, and flag anyone unseated or any table over capacity. -->
+
+| Table | Guests | Notes |
+|---|---|---|
+| 1 | | |
 
 ## Room block / logistics (destination or out-of-town)
 
-<!-- If there's a hotel room block: how many rooms held, booking deadline, attrition rules
-     (when unbooked rooms get released and who eats the cost). -->
+<!-- Quick version here; full details (rates, attrition, travel) go in `travel-logistics.md` if it's a
+     destination wedding. If there's a hotel room block: how many rooms held, booking deadline, and the
+     attrition rule — when unbooked rooms are released and who eats the cost. -->

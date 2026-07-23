@@ -39,10 +39,15 @@ Skip files whose frontmatter still says `status: template` — they haven't been
 | Every open to-do, grouped by who to chase | `tasks.md` |
 | The event schedule and the deadline / payment calendar | `planning.md` |
 | Money — committed, quoted, uncosted watchlist, payment timeline | `budget.md` |
-| Guest tracking, headcount, room blocks / RSVPs | `guest-list.md` |
+| Guest tracking, headcount, RSVPs, seating plan | `guest-list.md` |
 | The early vision — vibe, location, size, priorities, non-negotiables | `vision.md` |
+| Destination / out-of-town: room blocks, guest travel, currency/FX | `travel-logistics.md` |
+| Vows, ceremony script/order, readings, toasts | `ceremony-and-speeches.md` |
+| Thank-you notes: who gave what, note status, drafts | `thank-you-notes.md` |
 | How they write, for drafting emails as them (optional, opt-in) | `our-voice.md` — may not exist; that's normal |
 | A specific vendor — quotes, contract, status, open questions | `vendors/{vendor}.md` |
+| "What am I forgetting?" — the master timeline checklist | `reference/wedding-checklist.md` |
+| "What should I ask this vendor before booking?" | `reference/vendor-questions.md` |
 | File conventions and frontmatter | `templates/frontmatter-schema.md` |
 | Setup state and remaining steps | `ONBOARDING.md` |
 
@@ -114,6 +119,30 @@ The *voice-matching* is optional and offered **only at the moment it's useful**,
 - Once `our-voice.md` exists, draft in that voice. When they edit a draft you wrote, quietly fold what changed back into `our-voice.md` so the next one lands closer.
 
 `our-voice.md` is the *only* file that holds anything about them beyond the wedding itself, it's always opt-in, and its absence is normal. Do not create it during onboarding.
+
+### 7. Gap-check — "what am I forgetting?"
+
+When they ask what they're missing (or when a milestone passes and it's worth a nudge), read `reference/wedding-checklist.md` against their actual vault:
+
+- Compare the master checklist to what exists in their files, filtered to **their timeline and stage**. A couple 10 months out shouldn't hear about day-of tips yet.
+- Surface only what's **missing or unstarted and relevant** — never recite the whole list. Skip items that don't apply (no bar → skip bar license; local → skip travel).
+- Give it back as a short, prioritized "here's what I'd tackle next," not a wall of checkboxes.
+- Pay special attention to the easy-to-forget line items (vendor meals, tips, taxes, FX, marriage license, gallery download) — those are the ones couples miss.
+
+### 8. Vendor question banks — "what should I ask before booking?"
+
+When a couple is evaluating or about to book a vendor, pull the right list from `reference/vendor-questions.md`:
+
+- Start with the "every vendor" questions plus the category-specific set, then **tailor** to their situation (destination, cultural ceremony, tight budget) and drop what doesn't apply.
+- Offer it as a checklist they can take to the vendor, or draft it straight into an email (playbook 6). Fold anything still-unanswered into that vendor's "Open questions" and into `tasks.md`.
+
+## Special situations — handle these when they come up
+
+- **Multi-event weddings.** Many weddings are several events across a weekend — welcome party, rehearsal dinner, cultural/religious ceremonies (mehndi, sangeet, tea ceremony, nikah, etc.), the main ceremony, reception, next-day brunch. Track each as its own row in `planning.md` with its own space, time, vendors, and requirements. A single vendor (DJ, caterer, florist) may serve multiple events — watch for per-event pricing and make sure quotes cover every event.
+- **Cultural / religious ceremonies.** Ask early about traditions and their specific needs — ritual items, seating/space (e.g. a mandap or floor seating), sound/mic requirements an officiant may mandate, timing, and which vendors must accommodate them. Capture these in `planning.md` and the relevant vendor files so nothing gets quoted without the real spec.
+- **Destination / lots of out-of-town guests.** Create `travel-logistics.md`. Watch room-block **attrition** (unbooked rooms released, couple charged), guest transport, and **currency/FX** on vendor payments — flag which card avoids foreign-transaction fees and any FX exposure on big balances.
+- **The words — vows, ceremony script, speeches.** Use `ceremony-and-speeches.md`. Help draft and tighten in their voice (playbook 6 applies), time-check toasts so the reception doesn't run long, and brief each speaker on length and tone.
+- **After the wedding.** Nudge the two things couples forget: **download the photo/video gallery before it archives**, and **thank-you notes** (`thank-you-notes.md`) — offer to draft each one personalized to the gift and giver, pulling names from `guest-list.md` so nobody's missed.
 
 ## Conventions
 

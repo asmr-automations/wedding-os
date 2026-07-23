@@ -17,7 +17,17 @@ Wherever you are, it meets you there and grows with you:
 - **Planning** — tracks the vendors you're comparing, keeps one to-do list grouped by who to chase, and remembers every open thread.
 - **Booking** — the heavy lifting: reads a vendor's quote against their own published prices to catch markups, triages a contract for the clauses that actually bite (cancellation penalties, force-majeure gaps, auto-billed overages), and builds a payment calendar that flags months where everything lands at once.
 
-It'll also draft your vendor emails — the price-negotiation ask, the polite chase, the "please confirm in writing." If you ever want those to sound like *you* rather than a template, paste it one email you've written and it'll match your style from then on. Totally optional, and only if you ask.
+And whatever stage you're in, it also:
+
+- 📄 **Reads any document** you give it — quotes, contracts, invoices — and explains it, flags overcharges, and pulls out the risky clauses in plain English
+- 🔎 **Researches vendors** — finds options in your area or price range, and digs into the ones you're already talking to
+- ✅ **Keeps your to-do list and deadline/payment calendar** current, and warns you when payments pile up
+- ❓ **Answers "what am I forgetting?"** — checks your plan against a full wedding checklist and tells you what's next for your timeline
+- 📋 **Tells you what to ask** before booking any vendor
+- 👥 **Tracks RSVPs and helps with seating**
+- 🎊 **Handles multi-day and cultural/religious weddings** — several events, each with its own vendors and traditions
+- ✈️ **Sorts destination logistics** — room blocks, guest travel info, and currency/fees on payments
+- 💌 **Drafts your vendor emails, vows, toasts, and thank-you notes** — in your own voice if you want (paste it one thing you've written and it matches your style; totally optional)
 
 ## What you need
 
@@ -63,6 +73,7 @@ Everything here is for your AI assistant, not for you — but if you're curious 
 | `CLAUDE.md`, `GEMINI.md` | Tiny pointer files so whichever assistant you use finds the instructions. |
 | `ONBOARDING.md` | A little notepad the assistant uses to remember where you left off, so you can stop and pick up anytime. |
 | `templates/` | The assistant's blank forms — it fills these in from your conversation. You never open them. |
+| `reference/` | Built-in know-how the assistant draws on — a full wedding checklist and the questions to ask each vendor. |
 | `example/` | A finished pretend wedding (Aisha & Marcus) you can peek at anytime by asking "show me the example." |
 
 ## License

@@ -39,6 +39,11 @@ Keep this vocabulary tight:
 | `guest-list` | Guest tracking (`guest-list.md`) |
 | `tasks` | The open to-do list (`tasks.md`) |
 | `vendor` | A file in `vendors/` |
+| `travel` | Destination logistics (`travel-logistics.md`) |
+| `ceremony` | Vows, ceremony script, speeches (`ceremony-and-speeches.md`) |
+| `thank-you` | Thank-you note tracking (`thank-you-notes.md`) |
+| `voice` | The opt-in writing-voice file (`our-voice.md`) |
+| `reference` | Shared reference material in `reference/` (ships filled) |
 | `index` | A folder README |
 
 If none fit, propose a new type to the couple and add it here when they agree. Don't invent types silently.
